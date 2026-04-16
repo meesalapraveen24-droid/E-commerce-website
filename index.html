@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LuxeCart — Premium online shopping destination. Discover trending fashion, electronics, home decor and more with exclusive deals." />
+  <title>LuxeCart — Premium E-Commerce Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════  LOADER  ═══════════════════ -->
+  <div id="page-loader" class="loader-overlay">  git init
+  git add .
+  git commit -m "Initial commit"
+  git branch -M main
+  git remote add origin https://github.com/meesalapraveen24-droid/E-commerce-website.git
+  git push -u origin main  git init
+  git add .
+  git commit -m "Initial commit"
+  git branch -M main
+  git remote add origin https://github.com/meesalapraveen24-droid/E-commerce-website.git
+  git push -u origin main  git init
+  git add .
+  git commit -m "Initial commit"
+  git branch -M main
+  git remote add origin https://github.com/meesalapraveen24-droid/E-commerce-website.git
+  git push -u origin main  git init
+  git add .
+  git commit -m "Initial commit"
+  git branch -M main
+  git remote add origin https://github.com/meesalapraveen24-droid/E-commerce-website.git
+  git push -u origin maingit init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/meesalapraveen24-droid/E-commerce-website.git
+git push -u origin main
+    <div class="loader-spinner">
+      <div class="spinner-ring"></div>
+      <span class="loader-text">LuxeCart</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════  HEADER / NAV  ═══════════════════ -->
+  <header id="site-header" class="site-header">
+    <!-- Top bar -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <span><i class="fas fa-truck"></i> Free shipping on orders over ₹999</span>
+        <div class="top-bar-links">
+          <a href="#"><i class="fas fa-headset"></i> Support</a>
+          <a href="#"><i class="fas fa-undo"></i> Easy Returns</a>
+        </div>
+      </div>
+    </div>
+    <!-- Main nav -->
+    <nav class="main-nav">
+      <div class="container nav-inner">
+        <a href="#" class="logo" id="logo">
+          <span class="logo-icon"><i class="fas fa-gem"></i></span>
+          <span class="logo-text">Luxe<span>Cart</span></span>
+        </a>
+        <!-- Search -->
+        <div class="search-bar" id="search-bar">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" id="search-input" placeholder="Search products, categories, brands..." autocomplete="off" />
+          <button class="search-btn" id="search-btn" aria-label="Search"><i class="fas fa-arrow-right"></i></button>
+          <div class="search-suggestions" id="search-suggestions"></div>
+        </div>
+        <!-- Nav actions -->
+        <div class="nav-actions">
+          <button class="nav-icon-btn" id="theme-toggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+          <button class="nav-icon-btn" id="wishlist-toggle" aria-label="Wishlist">
+            <i class="fas fa-heart"></i>
+            <span class="badge" id="wishlist-count">0</span>
+          </button>
+          <button class="nav-icon-btn" id="cart-toggle" aria-label="Cart">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="badge" id="cart-count">0</span>
+          </button>
+          <button class="nav-icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+      <!-- Category nav -->
+      <div class="category-nav" id="category-nav">
+        <div class="container cat-nav-inner">
+          <button class="cat-link active" data-category="all">All Products</button>
+          <button class="cat-link" data-category="electronics">Electronics</button>
+          <button class="cat-link" data-category="fashion">Fashion</button>
+          <button class="cat-link" data-category="home">Home & Living</button>
+          <button class="cat-link" data-category="beauty">Beauty</button>
+          <button class="cat-link" data-category="sports">Sports</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════  MOBILE MENU  ═══════════════════ -->
+  <div class="mobile-menu-overlay" id="mobile-menu-overlay"></div>
+  <aside class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-header">
+      <span class="logo-text">Luxe<span>Cart</span></span>
+      <button class="close-btn" id="mobile-menu-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="mobile-menu-body">
+      <input type="text" class="mobile-search" id="mobile-search" placeholder="Search products..." />
+      <nav class="mobile-nav-links">
+        <a href="#" data-category="all"><i class="fas fa-th-large"></i> All Products</a>
+        <a href="#" data-category="electronics"><i class="fas fa-laptop"></i> Electronics</a>
+        <a href="#" data-category="fashion"><i class="fas fa-tshirt"></i> Fashion</a>
+        <a href="#" data-category="home"><i class="fas fa-couch"></i> Home & Living</a>
+        <a href="#" data-category="beauty"><i class="fas fa-spa"></i> Beauty</a>
+        <a href="#" data-category="sports"><i class="fas fa-running"></i> Sports</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- ═══════════════════  MAIN CONTENT  ═══════════════════ -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-badge"><i class="fas fa-fire"></i> New Season Collection 2026</span>
+          <h1 class="hero-title">Discover Your <span class="gradient-text">Perfect Style</span></h1>
+          <p class="hero-description">Explore thousands of premium products with unbeatable prices. Your one-stop destination for everything you love.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary btn-lg"><i class="fas fa-shopping-bag"></i> Shop Now</a>
+            <a href="#categories" class="btn btn-outline btn-lg"><i class="fas fa-compass"></i> Explore</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="50000">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Products</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="25000">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Brands</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card hero-card-1">
+            <div class="card-glow"></div>
+            <i class="fas fa-headphones-alt"></i>
+            <span>Premium Audio</span>
+          </div>
+          <div class="hero-card hero-card-2">
+            <div class="card-glow"></div>
+            <i class="fas fa-gem"></i>
+            <span>Luxury Fashion</span>
+          </div>
+          <div class="hero-card hero-card-3">
+            <div class="card-glow"></div>
+            <i class="fas fa-home"></i>
+            <span>Home Décor</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES STRIP -->
+    <section class="features-strip">
+      <div class="container features-inner">
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-truck"></i></div>
+          <div><strong>Free Delivery</strong><span>On orders ₹999+</span></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+          <div><strong>Secure Payment</strong><span>100% protected</span></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-undo"></i></div>
+          <div><strong>Easy Returns</strong><span>30-day policy</span></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-headset"></i></div>
+          <div><strong>24/7 Support</strong><span>Dedicated help</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Categories</span>
+          <h2 class="section-title">Shop by <span class="gradient-text">Category</span></h2>
+          <p class="section-subtitle">Browse our curated collections across every category</p>
+        </div>
+        <div class="categories-grid" id="categories-grid">
+          <!-- JS rendered -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FLASH DEALS -->
+    <section class="section deals-section" id="deals">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge hot"><i class="fas fa-bolt"></i> Limited Time</span>
+          <h2 class="section-title">Flash <span class="gradient-text">Deals</span></h2>
+          <p class="section-subtitle">Grab these deals before they're gone!</p>
+          <div class="countdown" id="countdown">
+            <div class="cd-item"><span id="cd-hours">00</span><small>Hours</small></div>
+            <div class="cd-item"><span id="cd-minutes">00</span><small>Min</small></div>
+            <div class="cd-item"><span id="cd-seconds">00</span><small>Sec</small></div>
+          </div>
+        </div>
+        <div class="deals-grid" id="deals-grid">
+          <!-- JS rendered -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Trending</span>
+          <h2 class="section-title">Our <span class="gradient-text">Products</span></h2>
+          <p class="section-subtitle">Hand-picked premium products just for you</p>
+        </div>
+        <!-- Filters -->
+        <div class="product-filters" id="product-filters">
+          <div class="filter-group">
+            <label>Sort by</label>
+            <select id="sort-select">
+              <option value="default">Featured</option>
+              <option value="price-low">Price: Low → High</option>
+              <option value="price-high">Price: High → Low</option>
+              <option value="rating">Best Rating</option>
+              <option value="name">Name A-Z</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>Price Range</label>
+            <select id="price-filter">
+              <option value="all">All Prices</option>
+              <option value="0-500">Under ₹500</option>
+              <option value="500-1000">₹500 – ₹1,000</option>
+              <option value="1000-5000">₹1,000 – ₹5,000</option>
+              <option value="5000-100000">₹5,000+</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>Rating</label>
+            <select id="rating-filter">
+              <option value="all">All Ratings</option>
+              <option value="4">4★ & above</option>
+              <option value="3">3★ & above</option>
+            </select>
+          </div>
+          <span class="results-count" id="results-count"></span>
+        </div>
+        <!-- Product Grid -->
+        <div class="products-grid" id="products-grid">
+          <!-- JS rendered -->
+        </div>
+        <div class="load-more-wrap">
+          <button class="btn btn-outline btn-lg" id="load-more-btn">Load More Products</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Reviews</span>
+          <h2 class="section-title">What Our <span class="gradient-text">Customers Say</span></h2>
+        </div>
+        <div class="testimonials-slider" id="testimonials-slider">
+          <!-- JS rendered -->
+        </div>
+        <div class="slider-dots" id="slider-dots"></div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="section newsletter-section" id="newsletter">
+      <div class="container newsletter-inner">
+        <div class="newsletter-content">
+          <h2>Get <span class="gradient-text">20% Off</span> Your First Order</h2>
+          <p>Subscribe to our newsletter and never miss out on exclusive deals, new arrivals, and insider tips.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <div class="input-wrap">
+              <i class="fas fa-envelope"></i>
+              <input type="email" id="newsletter-email" placeholder="Enter your email address" required />
+            </div>
+            <button type="submit" class="btn btn-primary">Subscribe <i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════  CART SIDEBAR  ═══════════════════ -->
+  <div class="sidebar-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="sidebar-header">
+      <h3><i class="fas fa-shopping-bag"></i> Your Cart</h3>
+      <button class="close-btn" id="cart-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <!-- JS rendered -->
+    </div>
+    <div class="cart-empty" id="cart-empty">
+      <i class="fas fa-shopping-basket"></i>
+      <p>Your cart is empty</p>
+      <span>Add products to get started!</span>
+    </div>
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-summary">
+        <div class="summary-row"><span>Subtotal</span><span id="cart-subtotal">₹0</span></div>
+        <div class="summary-row"><span>Shipping</span><span id="cart-shipping">Free</span></div>
+        <div class="summary-row total"><span>Total</span><span id="cart-total">₹0</span></div>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkout-btn"><i class="fas fa-lock"></i> Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ═══════════════════  WISHLIST SIDEBAR  ═══════════════════ -->
+  <div class="sidebar-overlay" id="wishlist-overlay"></div>
+  <aside class="cart-sidebar wishlist-sidebar" id="wishlist-sidebar">
+    <div class="sidebar-header">
+      <h3><i class="fas fa-heart"></i> Wishlist</h3>
+      <button class="close-btn" id="wishlist-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="wishlist-items">
+      <!-- JS rendered -->
+    </div>
+    <div class="cart-empty" id="wishlist-empty">
+      <i class="fas fa-heart"></i>
+      <p>Your wishlist is empty</p>
+      <span>Save items you love!</span>
+    </div>
+  </aside>
+
+  <!-- ═══════════════════  PRODUCT QUICK-VIEW MODAL  ═══════════════════ -->
+  <div class="modal-overlay" id="quickview-overlay"></div>
+  <div class="modal quickview-modal" id="quickview-modal">
+    <button class="close-btn modal-close" id="quickview-close"><i class="fas fa-times"></i></button>
+    <div class="quickview-body" id="quickview-body">
+      <!-- JS rendered -->
+    </div>
+  </div>
+
+  <!-- ═══════════════════  CHECKOUT MODAL  ═══════════════════ -->
+  <div class="modal-overlay" id="checkout-overlay"></div>
+  <div class="modal checkout-modal" id="checkout-modal">
+    <button class="close-btn modal-close" id="checkout-close"><i class="fas fa-times"></i></button>
+    <div class="checkout-body">
+      <div class="checkout-header">
+        <i class="fas fa-lock"></i>
+        <h2>Secure Checkout</h2>
+      </div>
+      <form id="checkout-form" class="checkout-form">
+        <div class="form-section">
+          <h4><i class="fas fa-user"></i> Personal Information</h4>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="checkout-name">Full Name</label>
+              <input type="text" id="checkout-name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="checkout-email">Email</label>
+              <input type="email" id="checkout-email" placeholder="john@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="checkout-phone">Phone Number</label>
+            <input type="tel" id="checkout-phone" placeholder="+91 98765 43210" required />
+          </div>
+        </div>
+        <div class="form-section">
+          <h4><i class="fas fa-map-marker-alt"></i> Shipping Address</h4>
+          <div class="form-group">
+            <label for="checkout-address">Address</label>
+            <input type="text" id="checkout-address" placeholder="123, Main Street" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="checkout-city">City</label>
+              <input type="text" id="checkout-city" placeholder="Mumbai" required />
+            </div>
+            <div class="form-group">
+              <label for="checkout-pincode">Pin Code</label>
+              <input type="text" id="checkout-pincode" placeholder="400001" required />
+            </div>
+          </div>
+        </div>
+        <div class="form-section">
+          <h4><i class="fas fa-credit-card"></i> Payment Method</h4>
+          <div class="payment-options">
+            <label class="payment-option active">
+              <input type="radio" name="payment" value="card" checked />
+              <div class="payment-card">
+                <i class="fas fa-credit-card"></i>
+                <span>Credit / Debit Card</span>
+              </div>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="upi" />
+              <div class="payment-card">
+                <i class="fas fa-mobile-alt"></i>
+                <span>UPI</span>
+              </div>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="cod" />
+              <div class="payment-card">
+                <i class="fas fa-money-bill-wave"></i>
+                <span>Cash on Delivery</span>
+              </div>
+            </label>
+          </div>
+        </div>
+        <div class="checkout-total">
+          <span>Order Total:</span>
+          <span id="checkout-total-amount">₹0</span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg"><i class="fas fa-check-circle"></i> Place Order</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ═══════════════════  ORDER SUCCESS MODAL  ═══════════════════ -->
+  <div class="modal-overlay" id="success-overlay"></div>
+  <div class="modal success-modal" id="success-modal">
+    <div class="success-body">
+      <div class="success-icon">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h2>Order Placed Successfully!</h2>
+      <p>Thank you for your purchase. Your order <strong id="order-id">#LXC000000</strong> has been confirmed.</p>
+      <p class="delivery-est"><i class="fas fa-truck"></i> Estimated delivery: <strong>3-5 business days</strong></p>
+      <button class="btn btn-primary btn-lg" id="success-close-btn">Continue Shopping</button>
+    </div>
+  </div>
+
+  <!-- ═══════════════════  TOAST  ═══════════════════ -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ═══════════════════  SCROLL-TO-TOP  ═══════════════════ -->
+  <button class="scroll-top-btn" id="scroll-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- ═══════════════════  FOOTER  ═══════════════════ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col brand-col">
+        <a href="#" class="logo">
+          <span class="logo-icon"><i class="fas fa-gem"></i></span>
+          <span class="logo-text">Luxe<span>Cart</span></span>
+        </a>
+        <p>Your premium destination for quality products at unbeatable prices. Shop smart, live luxe.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-list">
+          <li><i class="fas fa-map-marker-alt"></i> 123 Commerce St, Mumbai</li>
+          <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+          <li><i class="fas fa-envelope"></i> hello@luxecart.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 LuxeCart. All rights reserved.</p>
+        <div class="payment-icons">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-amex"></i>
+          <i class="fab fa-cc-paypal"></i>
+          <i class="fab fa-google-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
